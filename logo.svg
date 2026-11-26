@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Masrofi">
+  <defs>
+    <linearGradient id="surface" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#343379"/>
+      <stop offset="1" stop-color="#141735"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="119" fill="url(#surface)"/>
+  <path d="M156 185l150-42c18-5 35 5 40 22l8 26H156z" fill="#59dfc9"/>
+  <rect x="128" y="177" width="256" height="180" rx="36" fill="#f4f2ff"/>
+  <path d="M175 305v-33m36 33v-55m36 55v-80" fill="none" stroke="#5553a5" stroke-width="17" stroke-linecap="round"/>
+  <path d="M384 236h-44a27 27 0 0 0 0 54h44z" fill="#59dfc9"/>
+  <circle cx="341" cy="263" r="7" fill="#243459"/>
+</svg>
